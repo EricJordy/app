@@ -38,13 +38,13 @@ body {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  color: white;
+  color: #2c3e50;
   font-weight: bold;
   font-size: 1.2rem;
 }
 
 .icono-logo {
-  color: #90EE90;
+  color: #228B22;
   animation: girar-suave 6s ease-in-out infinite;
 }
 
