@@ -156,6 +156,16 @@ const PaginaEcoconciencia = () => {
         <div className="contenedor-video">
           <h2>El Impacto Real de los Plásticos</h2>
           <div className="reproductor-video">
+            <div className="video-placeholder">
+              <div className="play-button">▶</div>
+              <p>Video: El Impacto Real de los Plásticos</p>
+              <div className="video-bg">
+                <img 
+                  src="https://images.unsplash.com/flagged/photo-1572213426852-0e4ed8f41ff6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHw0fHxwbGFzdGljJTIwcG9sbHV0aW9ufGVufDB8fHx8MTc1NDM2OTM5OHww&ixlib=rb-4.1.0&q=85"
+                  alt="Video thumbnail"
+                />
+              </div>
+            </div>
             <iframe
               src="https://www.youtube.com/embed/glsODVQm3A4?rel=0&modestbranding=1"
               title="Video sobre contaminación plástica"
@@ -163,6 +173,7 @@ const PaginaEcoconciencia = () => {
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               allowFullScreen
               loading="lazy"
+              className="iframe-video"
             ></iframe>
           </div>
         </div>
