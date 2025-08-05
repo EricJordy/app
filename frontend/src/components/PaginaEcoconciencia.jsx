@@ -299,6 +299,16 @@ const PaginaEcoconciencia = () => {
         <div className="contenedor-video">
           <h2>Soluciones para un Futuro Verde</h2>
           <div className="reproductor-video">
+            <div className="video-placeholder">
+              <div className="play-button">▶</div>
+              <p>Video: Soluciones para un Futuro Verde</p>
+              <div className="video-bg">
+                <img 
+                  src="https://images.pexels.com/photos/1933386/pexels-photo-1933386.jpeg"
+                  alt="Video thumbnail"
+                />
+              </div>
+            </div>
             <iframe
               src="https://www.youtube.com/embed/iqaIJekthXA?rel=0&modestbranding=1"
               title="Video sobre soluciones ambientales"
@@ -306,6 +316,7 @@ const PaginaEcoconciencia = () => {
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               allowFullScreen
               loading="lazy"
+              className="iframe-video"
             ></iframe>
           </div>
         </div>
