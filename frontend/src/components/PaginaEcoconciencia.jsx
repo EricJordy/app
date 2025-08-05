@@ -310,19 +310,19 @@ const PaginaEcoconciencia = () => {
           <p>Escanea el código QR y únete a nuestra comunidad verde</p>
           <div className="imagen-qr-container">
             <div className="qr-con-fondo">
-              <img 
-                src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://docs.google.com/forms/d/e/1FAIpQLSfm4yvmnhAtCxRZ7W7vIHcFY11L900ebAMzKm5pv9EEKcg-bw/viewform"
-                alt="Código QR"
-                className="imagen-qr"
-                onClick={() => window.open('https://docs.google.com/forms/d/e/1FAIpQLSfm4yvmnhAtCxRZ7W7vIHcFY11L900ebAMzKm5pv9EEKcg-bw/viewform', '_blank')}
-              />
               <div className="fondo-qr">
                 <img 
-                  src="https://images.unsplash.com/photo-1604187351574-c75ca79f5807?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwzfHxyZWN5Y2xpbmd8ZW58MHx8fHwxNzU0MzY5NDAyfDA&ixlib=rb-4.1.0&q=85"
+                  src="https://images.unsplash.com/photo-1611284446314-60a58ac0deb9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwxfHxyZWN5Y2xpbmd8ZW58MHx8fHwxNzU0MzY5NDAyfDA&ixlib=rb-4.1.0&q=85"
                   alt="Fondo reciclaje"
                   className="imagen-fondo-qr"
                 />
               </div>
+              <img 
+                src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://docs.google.com/forms/d/e/1FAIpQLSfm4yvmnhAtCxRZ7W7vIHcFY11L900ebAMzKm5pv9EEKcg-bw/viewform&color=2c3e50&bgcolor=ffffff"
+                alt="Código QR"
+                className="imagen-qr"
+                onClick={() => window.open('https://docs.google.com/forms/d/e/1FAIpQLSfm4yvmnhAtCxRZ7W7vIHcFY11L900ebAMzKm5pv9EEKcg-bw/viewform', '_blank')}
+              />
             </div>
           </div>
         </div>
