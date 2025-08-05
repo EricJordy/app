@@ -493,12 +493,41 @@ body {
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
 }
 
-.imagen-qr {
-  border-radius: 15px;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+.qr-con-fondo {
+  position: relative;
   width: 250px;
   height: 250px;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.imagen-qr {
+  position: relative;
+  z-index: 2;
+  width: 200px;
+  height: 200px;
+  margin: 25px;
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.fondo-qr {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  opacity: 0.3;
+}
+
+.imagen-fondo-qr {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
+  filter: blur(1px);
 }
 
 /* Footer */
