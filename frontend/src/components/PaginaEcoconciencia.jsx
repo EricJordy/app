@@ -289,11 +289,12 @@ const PaginaEcoconciencia = () => {
           <h2>Soluciones para un Futuro Verde</h2>
           <div className="reproductor-video">
             <iframe
-              src="https://www.youtube.com/embed/iqaIJekthXA"
+              src="https://www.youtube.com/embed/iqaIJekthXA?rel=0&modestbranding=1"
               title="Video sobre soluciones ambientales"
               frameBorder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               allowFullScreen
+              loading="lazy"
             ></iframe>
           </div>
         </div>
